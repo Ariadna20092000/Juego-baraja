@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #2e7d32;
+    Color: White;
+}
+
+#jugadores {
+    display: flex;
+    justify-content: space-aroun;
+    margin-top: 20px;
+}
+.jugador {
+    background: #1b5e20;
+    padding: 10px;
+    border-radius: 8px;
+}
